@@ -12,7 +12,7 @@
   },
   "X669D": {
     "name": "Infinix HOT 30i",
-    "aliases": [],
+    "aliases": ["Infinix-X669", "Infinix-X669D", "X669D"],
     "supported": true,
     "display": "6.56\" IPS 90Hz",
     "soc": "Unisoc T606",
