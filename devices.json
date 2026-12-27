@@ -10,9 +10,9 @@
     "charging": "65W",
     "storage": "UFS 3.1"
   },
-  "X669D": {
+ "Infinix-X669D": {
     "name": "Infinix HOT 30i",
-    "aliases": ["Infinix-X669", "Infinix-X669D", "Infinix X669D", "X669D"],
+    "aliases": ["Infinix-X669", "Infinix X669D", "X669D", "x669d"],
     "supported": true,
     "display": "6.56\" IPS 90Hz",
     "soc": "Unisoc T606",
