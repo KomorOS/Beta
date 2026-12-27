@@ -1,10 +1,24 @@
 {
   "martini": {
     "name": "OnePlus 9RT",
-    "aliases": ["MT2111", "MT2110", "OP5155L1"]
+    "aliases": ["MT2111", "MT2110", "OP5155L1"],
+    "supported": true,
+    "display": "6.62\" AMOLED 120Hz",
+    "soc": "Snapdragon 888",
+    "gpu": "Adreno 660",
+    "battery": "4500 mAh",
+    "charging": "65W",
+    "storage": "UFS 3.1"
   },
   "X669D": {
     "name": "Infinix HOT 30i",
-    "aliases": []
+    "aliases": [],
+    "supported": true,
+    "display": "6.56\" IPS 90Hz",
+    "soc": "Unisoc T606",
+    "gpu": "Mali-G57 MP1",
+    "battery": "5000 mAh",
+    "charging": "18W",
+    "storage": "UFS 2.1"
   }
 }
