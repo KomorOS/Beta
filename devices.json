@@ -1,0 +1,10 @@
+{
+  "martini": {
+    "name": "OnePlus 9RT",
+    "aliases": ["MT2111", "MT2110", "OP5155L1"]
+  },
+  "X669D": {
+    "name": "Infinix HOT 30i",
+    "aliases": []
+  }
+}
