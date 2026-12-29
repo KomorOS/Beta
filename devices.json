@@ -2,7 +2,7 @@
   "martini": {
     "name": "OnePlus 9RT",
     "aliases": ["MT2111", "MT2110", "OP5155L1"],
-    "supported": false,
+    "supported": true,
     "display": "6.62\" AMOLED 120Hz",
     "soc": "Snapdragon 888",
     "gpu": "Adreno 660",
