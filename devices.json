@@ -1,6 +1,6 @@
 {
   "martini": {
-    "name": "OnePlus 9RT",
+    "name": "一加 9RT",
     "aliases": ["MT2111", "MT2110", "OP5155L1"],
     "supported": true,
     "display": "6.62\" AMOLED 120Hz",
